@@ -1,0 +1,1 @@
+Header and namelist/input files necessary to repeat simulations described in the corresponding manuscript. ROMS NetCDF files for the model grid, boundary conditions, atmospheric forcings, etc. can be found in the linked zenodo repository.
