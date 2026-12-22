@@ -1,0 +1,1 @@
+Modified ROMS code necessary for running OAE simulations with secondary precipitation. Key files that have been created and modified include mod_oae.F and copies of ECB source files (zaecb_*.h) with an added alkalinity term within ROMS/Nonlinear/Biology.
